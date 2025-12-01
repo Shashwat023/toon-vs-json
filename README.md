@@ -50,8 +50,9 @@ No cloud APIs were used.
 │     └─ tokenStats.js     # Token / size measurement utility
 └─ results/
    └─ results.txt
+```
 
-Installation & Setup
+## Installation & Setup
 
 1. Install Node dependencies
 npm install
@@ -75,7 +76,7 @@ ollama run gemma3
 This starts the local model server on:
 http://localhost:11434
 
-Datasets
+## Datasets
 1. Flat Dataset
 
 data/db.json
@@ -122,7 +123,7 @@ export function getTokenStats(text) {
 }
 
 
-Important Notes:
+## Important Notes:
 
 These are approximate GPT-style tokens, not Gemma’s internal tokens.
 
@@ -168,7 +169,7 @@ Nested TOON:
   approxTokens ≈ 5121
 
 
-Observations:
+## Observations:
 
 Token size increased for both formats.
 
@@ -178,7 +179,7 @@ Model responses showed no quality improvement.
 
 In some cases, entity matching failed entirely.
 
-Conclusion:
+## Conclusion:
 
 Raw nested data is a bad input form for TOON.
 
