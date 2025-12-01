@@ -1,0 +1,857 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "first": "John",
+      "last": "Doe"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "John Doe is a software engineer who enjoys working on modern web applications and backend systems.",
+      "roles": ["developer", "mentor"],
+      "interests": ["programming", "gaming", "web dev", "startups"]
+    },
+    "contacts": {
+      "email": "john.doe@example.com",
+      "phone": "+91-9000000001",
+      "social": {
+        "github": "johndoe-dev",
+        "linkedin": "john-doe-dev"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "123 Code Lane",
+        "locality": "Tech Park",
+        "city": "Hackerville",
+        "state": "CodeState",
+        "pincode": "123456"
+      },
+      "office": {
+        "label": "Office",
+        "street": "9 Startup Street",
+        "locality": "FinTech District",
+        "city": "Hackerville",
+        "state": "CodeState",
+        "pincode": "654321"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-21T10:15:00Z" },
+      { "type": "purchase", "timestamp": "2025-11-22T12:00:00Z", "amount": 1999 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": {
+      "first": "Priya",
+      "last": "Verma"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Priya Verma is a UI/UX designer focused on clean and accessible interfaces.",
+      "roles": ["designer"],
+      "interests": ["design", "photography", "travel"]
+    },
+    "contacts": {
+      "email": "priya.verma@example.com",
+      "phone": "+91-9000000002",
+      "social": {
+        "dribbble": "priyav",
+        "behance": "priya-designs"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "88 Creative Ave",
+        "locality": "Indiranagar",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "pincode": "560038"
+      },
+      "office": {
+        "label": "Office",
+        "street": "34 Design Street",
+        "locality": "Startup Hub",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "pincode": "380065"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-20T09:00:00Z" },
+      { "type": "upload", "timestamp": "2025-11-23T15:30:00Z", "items": 5 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": {
+      "first": "Aarav",
+      "last": "Sharma"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Aarav Sharma is a full stack developer working on scalable web platforms.",
+      "roles": ["developer"],
+      "interests": ["javascript", "system design", "cricket"]
+    },
+    "contacts": {
+      "email": "aarav.sharma@example.com",
+      "phone": "+91-9000000003",
+      "social": {
+        "github": "aaravsharma",
+        "linkedin": "aarav-sharma"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "12 Silicon Street",
+        "locality": "Sector 18",
+        "city": "Noida",
+        "state": "UP",
+        "pincode": "201301"
+      },
+      "office": {
+        "label": "Office",
+        "street": "29 Cloud Park",
+        "locality": "IT Zone",
+        "city": "Noida",
+        "state": "UP",
+        "pincode": "103102"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-18T11:20:00Z" },
+      { "type": "code_push", "timestamp": "2025-11-19T19:45:00Z", "commits": 3 }
+    ]
+  },
+  {
+    "id": 4,
+    "name": {
+      "first": "Ananya",
+      "last": "Iyer"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Ananya Iyer is an AI researcher exploring deep learning and NLP models.",
+      "roles": ["researcher"],
+      "interests": ["deep learning", "NLP", "reading"]
+    },
+    "contacts": {
+      "email": "ananya.iyer@example.com",
+      "phone": "+91-9000000004",
+      "social": {
+        "github": "ananya-ml",
+        "linkedin": "ananya-iyer"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "9 Tensor Road",
+        "locality": "Adyar",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "600020"
+      },
+      "office": {
+        "label": "Office",
+        "street": "15 Research Park",
+        "locality": "Tech Corridor",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "020006"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-19T08:30:00Z" },
+      { "type": "paper_submit", "timestamp": "2025-11-24T16:00:00Z", "title": "LLM Optimization" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": {
+      "first": "Vikram",
+      "last": "Singh"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Vikram Singh is a cybersecurity analyst specializing in network defense.",
+      "roles": ["engineer"],
+      "interests": ["networks", "security", "CTFs"]
+    },
+    "contacts": {
+      "email": "vikram.singh@example.com",
+      "phone": "+91-9000000005",
+      "social": {
+        "github": "vikramsec",
+        "linkedin": "vikram-singh-sec"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "101 Secure Blvd",
+        "locality": "Sector 62",
+        "city": "Noida",
+        "state": "UP",
+        "pincode": "201309"
+      },
+      "office": {
+        "label": "Office",
+        "street": "70 Cyber Park",
+        "locality": "Security District",
+        "city": "Noida",
+        "state": "UP",
+        "pincode": "903102"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-17T07:50:00Z" },
+      { "type": "scan", "timestamp": "2025-11-18T14:10:00Z", "targets": 12 }
+    ]
+  },
+  {
+    "id": 6,
+    "name": {
+      "first": "Neha",
+      "last": "Kapoor"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Neha Kapoor is a content strategist working with tech startups.",
+      "roles": ["strategist"],
+      "interests": ["writing", "SEO", "marketing"]
+    },
+    "contacts": {
+      "email": "neha.kapoor@example.com",
+      "phone": "+91-9000000006",
+      "social": {
+        "linkedin": "neha-kapoor-content",
+        "twitter": "nehawrites"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "55 Media Street",
+        "locality": "South Extension",
+        "city": "Delhi",
+        "state": "Delhi",
+        "pincode": "110049"
+      },
+      "office": {
+        "label": "Office",
+        "street": "20 Startup Lane",
+        "locality": "Business Hub",
+        "city": "Delhi",
+        "state": "Delhi",
+        "pincode": "940011"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-15T10:00:00Z" },
+      { "type": "publish", "timestamp": "2025-11-16T18:20:00Z", "articles": 2 }
+    ]
+  },
+  {
+    "id": 7,
+    "name": {
+      "first": "Kunal",
+      "last": "Gupta"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Kunal Gupta is a DevOps specialist who automates infrastructure and deployments.",
+      "roles": ["engineer"],
+      "interests": ["cloud", "automation", "linux"]
+    },
+    "contacts": {
+      "email": "kunal.gupta@example.com",
+      "phone": "+91-9000000007",
+      "social": {
+        "github": "kunal-devops",
+        "linkedin": "kunal-gupta-devops"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "31 Pipeline Lane",
+        "locality": "DLF Phase 3",
+        "city": "Gurgaon",
+        "state": "Haryana",
+        "pincode": "122010"
+      },
+      "office": {
+        "label": "Office",
+        "street": "40 CI/CD Avenue",
+        "locality": "Automation Park",
+        "city": "Gurgaon",
+        "state": "Haryana",
+        "pincode": "010221"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-14T09:25:00Z" },
+      { "type": "deploy", "timestamp": "2025-11-15T13:45:00Z", "services": 4 }
+    ]
+  },
+  {
+    "id": 8,
+    "name": {
+      "first": "Simran",
+      "last": "Kaur"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Simran Kaur is a QA automation engineer writing tests for web applications.",
+      "roles": ["engineer"],
+      "interests": ["testing", "selenium", "automation"]
+    },
+    "contacts": {
+      "email": "simran.kaur@example.com",
+      "phone": "+91-9000000008",
+      "social": {
+        "linkedin": "simran-kaur-qa",
+        "github": "simranqa"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "5 Bug Street",
+        "locality": "Model Town",
+        "city": "Ludhiana",
+        "state": "Punjab",
+        "pincode": "141002"
+      },
+      "office": {
+        "label": "Office",
+        "street": "15 Quality Road",
+        "locality": "Testing Park",
+        "city": "Ludhiana",
+        "state": "Punjab",
+        "pincode": "200141"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-13T08:40:00Z" },
+      { "type": "test_run", "timestamp": "2025-11-14T17:10:00Z", "tests": 120 }
+    ]
+  },
+  {
+    "id": 9,
+    "name": {
+      "first": "Rohit",
+      "last": "Mehta"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Rohit Mehta is a backend engineer working on APIs and microservices.",
+      "roles": ["developer"],
+      "interests": ["golang", "databases", "scalability"]
+    },
+    "contacts": {
+      "email": "rohit.mehta@example.com",
+      "phone": "+91-9000000009",
+      "social": {
+        "github": "rohit-backend",
+        "linkedin": "rohit-mehta"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "7 Server Road",
+        "locality": "Andheri East",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400069"
+      },
+      "office": {
+        "label": "Office",
+        "street": "19 Infra Street",
+        "locality": "Tech Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "960004"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-12T10:05:00Z" },
+      { "type": "api_release", "timestamp": "2025-11-13T20:30:00Z", "endpoints": 6 }
+    ]
+  },
+  {
+    "id": 10,
+    "name": {
+      "first": "Isha",
+      "last": "Malhotra"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Isha Malhotra is an HR analyst focusing on hiring and people analytics.",
+      "roles": ["analyst"],
+      "interests": ["recruitment", "analytics", "people ops"]
+    },
+    "contacts": {
+      "email": "isha.malhotra@example.com",
+      "phone": "+91-9000000010",
+      "social": {
+        "linkedin": "isha-malhotra-hr"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "29 Talent Road",
+        "locality": "Powai",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "400076"
+      },
+      "office": {
+        "label": "Office",
+        "street": "41 People Street",
+        "locality": "Corporate Park",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "pincode": "670004"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-11T09:55:00Z" },
+      { "type": "interview", "timestamp": "2025-11-12T16:15:00Z", "candidates": 4 }
+    ]
+  },
+  {
+    "id": 11,
+    "name": {
+      "first": "Siddharth",
+      "last": "Bose"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Siddharth Bose is a startup founder building SaaS tools.",
+      "roles": ["founder"],
+      "interests": ["product", "growth", "startups"]
+    },
+    "contacts": {
+      "email": "siddharth.bose@example.com",
+      "phone": "+91-9000000011",
+      "social": {
+        "linkedin": "siddharth-bose",
+        "twitter": "siddbose"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "73 Founder St",
+        "locality": "Salt Lake",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700091"
+      },
+      "office": {
+        "label": "Office",
+        "street": "2 SaaS Park",
+        "locality": "Sector V",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "190007"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-10T08:10:00Z" },
+      { "type": "demo", "timestamp": "2025-11-11T14:40:00Z", "clients": 3 }
+    ]
+  },
+  {
+    "id": 12,
+    "name": {
+      "first": "Nikita",
+      "last": "Joshi"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Nikita Joshi is a business analyst working on dashboards and KPIs.",
+      "roles": ["analyst"],
+      "interests": ["dashboards", "SQL", "excel"]
+    },
+    "contacts": {
+      "email": "nikita.joshi@example.com",
+      "phone": "+91-9000000012",
+      "social": {
+        "linkedin": "nikita-joshi-ba"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "14 Insight Ave",
+        "locality": "Baner",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411045"
+      },
+      "office": {
+        "label": "Office",
+        "street": "50 BI Street",
+        "locality": "IT Park",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "540114"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-09T07:30:00Z" },
+      { "type": "report", "timestamp": "2025-11-10T18:00:00Z", "reports": 2 }
+    ]
+  },
+  {
+    "id": 13,
+    "name": {
+      "first": "Harsh",
+      "last": "Pandey"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Harsh Pandey is a cloud architect designing scalable systems on AWS.",
+      "roles": ["architect"],
+      "interests": ["aws", "kubernetes", "networking"]
+    },
+    "contacts": {
+      "email": "harsh.pandey@example.com",
+      "phone": "+91-9000000013",
+      "social": {
+        "github": "harsh-cloud",
+        "linkedin": "harsh-pandey-cloud"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "11 Cloud Way",
+        "locality": "Gomti Nagar",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "226010"
+      },
+      "office": {
+        "label": "Office",
+        "street": "60 Architect Lane",
+        "locality": "Tech District",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "010622"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-08T11:00:00Z" },
+      { "type": "design_review", "timestamp": "2025-11-09T17:25:00Z", "services": 5 }
+    ]
+  },
+  {
+    "id": 14,
+    "name": {
+      "first": "Tanvi",
+      "last": "Deshpande"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Tanvi Deshpande is a fintech analyst working with risk models.",
+      "roles": ["analyst"],
+      "interests": ["finance", "risk", "data"]
+    },
+    "contacts": {
+      "email": "tanvi.deshpande@example.com",
+      "phone": "+91-9000000014",
+      "social": {
+        "linkedin": "tanvi-deshpande-fin",
+        "twitter": "tanvi_fin"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "36 Finance Park",
+        "locality": "Wakad",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411057"
+      },
+      "office": {
+        "label": "Office",
+        "street": "80 Risk Road",
+        "locality": "FinHub",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "750114"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-07T10:45:00Z" },
+      { "type": "analysis", "timestamp": "2025-11-08T19:00:00Z", "models": 3 }
+    ]
+  },
+  {
+    "id": 15,
+    "name": {
+      "first": "Aditya",
+      "last": "Kumar"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Aditya Kumar is an ML engineer training models on structured data.",
+      "roles": ["engineer"],
+      "interests": ["machine learning", "python", "experiments"]
+    },
+    "contacts": {
+      "email": "aditya.kumar@example.com",
+      "phone": "+91-9000000015",
+      "social": {
+        "github": "aditya-ml",
+        "linkedin": "aditya-kumar-ml"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "17 Gradient Path",
+        "locality": "Kankarbagh",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "800020"
+      },
+      "office": {
+        "label": "Office",
+        "street": "27 Data Street",
+        "locality": "Analytics Park",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "020008"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-06T09:15:00Z" },
+      { "type": "training_run", "timestamp": "2025-11-07T21:10:00Z", "epochs": 20 }
+    ]
+  },
+  {
+    "id": 16,
+    "name": {
+      "first": "Meera",
+      "last": "Sen"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Meera Sen is an operations manager optimizing internal processes.",
+      "roles": ["manager"],
+      "interests": ["operations", "optimization", "productivity"]
+    },
+    "contacts": {
+      "email": "meera.sen@example.com",
+      "phone": "+91-9000000016",
+      "social": {
+        "linkedin": "meera-sen-ops"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "63 Ops Street",
+        "locality": "New Town",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700135"
+      },
+      "office": {
+        "label": "Office",
+        "street": "45 Process Lane",
+        "locality": "Biz Park",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "531007"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-05T08:20:00Z" },
+      { "type": "workflow_update", "timestamp": "2025-11-06T16:40:00Z", "steps_changed": 7 }
+    ]
+  },
+  {
+    "id": 17,
+    "name": {
+      "first": "Deepak",
+      "last": "Rawat"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Deepak Rawat is a game developer building indie games.",
+      "roles": ["developer"],
+      "interests": ["unity", "unreal", "gaming"]
+    },
+    "contacts": {
+      "email": "deepak.rawat@example.com",
+      "phone": "+91-9000000017",
+      "social": {
+        "github": "deepak-games",
+        "linkedin": "deepak-rawat-games"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "91 Pixel Road",
+        "locality": "Rajpur",
+        "city": "Dehradun",
+        "state": "Uttarakhand",
+        "pincode": "248001"
+      },
+      "office": {
+        "label": "Office",
+        "street": "22 Game Park",
+        "locality": "Creative Hub",
+        "city": "Dehradun",
+        "state": "Uttarakhand",
+        "pincode": "100842"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-04T10:30:00Z" },
+      { "type": "build", "timestamp": "2025-11-05T19:50:00Z", "builds": 2 }
+    ]
+  },
+  {
+    "id": 18,
+    "name": {
+      "first": "Shreya",
+      "last": "Kulkarni"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Shreya Kulkarni is a data-driven product manager in fintech.",
+      "roles": ["product_manager"],
+      "interests": ["roadmaps", "analytics", "user research"]
+    },
+    "contacts": {
+      "email": "shreya.kulkarni@example.com",
+      "phone": "+91-9000000018",
+      "social": {
+        "linkedin": "shreya-kulkarni-pm"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "77 Learn Road",
+        "locality": "Aliganj",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "226024"
+      },
+      "office": {
+        "label": "Office",
+        "street": "88 Product Ave",
+        "locality": "Startup Hub",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "420622"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-03T09:05:00Z" },
+      { "type": "roadmap_update", "timestamp": "2025-11-04T18:35:00Z", "items": 4 }
+    ]
+  },
+  {
+    "id": 19,
+    "name": {
+      "first": "Nikhil",
+      "last": "Agarwal"
+    },
+    "profile": {
+      "gender": "male",
+      "bio": "Nikhil Agarwal is an e-commerce strategist focusing on growth.",
+      "roles": ["strategist"],
+      "interests": ["growth hacking", "ads", "funnels"]
+    },
+    "contacts": {
+      "email": "nikhil.agarwal@example.com",
+      "phone": "+91-9000000019",
+      "social": {
+        "linkedin": "nikhil-agarwal-ecom"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "27 Scale Road",
+        "locality": "Alambagh",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "226005"
+      },
+      "office": {
+        "label": "Office",
+        "street": "33 Funnel Street",
+        "locality": "Biz District",
+        "city": "Lucknow",
+        "state": "UP",
+        "pincode": "500622"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-02T08:55:00Z" },
+      { "type": "campaign_launch", "timestamp": "2025-11-03T20:00:00Z", "campaigns": 2 }
+    ]
+  },
+  {
+    "id": 20,
+    "name": {
+      "first": "Riya",
+      "last": "Mishra"
+    },
+    "profile": {
+      "gender": "female",
+      "bio": "Riya Mishra is a psychology graduate working on user research for digital products.",
+      "roles": ["researcher"],
+      "interests": ["behavior", "UX research", "mental health"]
+    },
+    "contacts": {
+      "email": "riya.mishra@example.com",
+      "phone": "+91-9000000020",
+      "social": {
+        "linkedin": "riya-mishra-ux",
+        "twitter": "riya_research"
+      }
+    },
+    "addresses": {
+      "home": {
+        "label": "Home",
+        "street": "6 Mind Street",
+        "locality": "Boring Road",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "800001"
+      },
+      "office": {
+        "label": "Office",
+        "street": "10 Research Lane",
+        "locality": "User Lab",
+        "city": "Patna",
+        "state": "Bihar",
+        "pincode": "100008"
+      }
+    },
+    "activity": [
+      { "type": "login", "timestamp": "2025-11-01T09:35:00Z" },
+      { "type": "study_session", "timestamp": "2025-11-02T17:55:00Z", "participants": 8 }
+    ]
+  }
+]

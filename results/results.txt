@@ -1,0 +1,45 @@
+----- JSON INPUT STATS (RAW) -----
+{ characters: 7025, bytes: 7025, approxTokens: 1913 }
+----------------------------
+
+Model Response:
+ John Doe is a male who loves coding and coffee. He's a programmer living in Hackerville.
+
+----- TOON INPUT STATS (RAW) -----
+{ characters: 3582, bytes: 3582, approxTokens: 1133 }
+----------------------------
+
+Model Response:
+ John Doe is a male who loves coding and coffee. He is a full stack developer with interests in web dev and startups. His address is 123 Code Lane, Tech Park, Hackerville, CodeState, "123456".
+
+
+
+----- JSON INPUT STATS (NESTED) -----
+{ characters: 15426, bytes: 15426, approxTokens: 4362 }
+----------------------------
+
+Model Response:
+ The provided text does not contain any information about a person named John. It lists profiles of various individuals working in different fields.
+
+----- TOON INPUT STATS (NESTED)-----
+{ characters: 18231, bytes: 18231, approxTokens: 5121 }
+----------------------------
+
+Model Response:
+ I'm sorry, but the provided data does not contain information about a person named John Doe. It lists information about 20 different individuals, but none of them are named John Doe.
+
+
+
+----- JSON INPUT STATS (FLATTENED) -----
+{ characters: 10865, bytes: 10865, approxTokens: 2813 }
+----------------------------
+
+Model Response:
+ John Doe is a software engineer who enjoys working on modern web applications and backend systems.
+
+----- TOON INPUT STATS (FLATTENED) -----
+{ characters: 5857, bytes: 5857, approxTokens: 1715 }
+----------------------------
+
+Model Response:
+ John Doe is a software engineer who enjoys working on modern web applications and backend systems.
